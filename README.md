@@ -25,3 +25,13 @@ Ukrainian, English, learning Polish.
 
 - LinkedIn: https://www.linkedin.com/in/antony-nosenko-454575b1/
 - GitHub: https://github.com/anosenko-productdesign
+
+## Tools
+
+- Figma, FigJam and Miro
+- Design systems and prototyping
+- UX research, usability testing and heuristic evaluation
+
+## Interests
+
+Product design, UX strategy, learning Polish and exploring new ways of working with AI.
